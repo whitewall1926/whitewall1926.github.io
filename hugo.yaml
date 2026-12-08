@@ -1,0 +1,28 @@
+baseURL: "https://whitewall1926.github.io/"
+languageCode: "zh-cn"
+title: "Whitewall 的博客"
+theme: "PaperMod"
+
+pagination:
+  pagerSize: 10
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+
+  homeInfoParams:
+    Title: "Whitewall 的博客"
+    Content: "记录研究、技术和思考。第一篇文章，正在准备中。"
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/whitewall1926"
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
